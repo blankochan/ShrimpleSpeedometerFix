@@ -23,6 +23,8 @@ public static class Dashboard__patches
             else
                 convertedSpeed = DashBoard.UnitsPerSecondToKHM(unitSpeed);
 
+            __instance.speedNumberDisplay.DisplayNumber = (int)convertedSpeed;
+
 
         }
     }

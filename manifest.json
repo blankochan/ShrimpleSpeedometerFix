@@ -1,6 +1,6 @@
 {
   "name": "ShrimpleSpeedometerFix",
-  "version_number": "1.0.0",
+  "version_number": "1.0.2",
   "description": "Makes the ingame speedometer use horizontal velocity",
   "website_url": "https://github.com/blankochan/ShrimpleSpeedometerFix",
   "dependencies": ["LavaGang-MelonLoader-0.7.3", "blankochan-AirframeAPI-1.0.0"]
